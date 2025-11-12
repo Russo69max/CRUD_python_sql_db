@@ -19,9 +19,10 @@ cursor = escola.cursor()
 # cursor.execute("UPDATE alunos SET nome = 'Juam' WHERE id = 1 ")
 # print(cursor.fetchall())
 
-cursor.execute("DELETE FROM alunos WHERE id = 3 ")
+# cursor.execute("DELETE FROM alunos WHERE id = 3 ")
 
 escola.commit()
+
 
 
 
